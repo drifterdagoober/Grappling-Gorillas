@@ -1,4 +1,4 @@
-# Grappling Gorillas 🦍
+# Grappling Gorillas
 
 Grappling Gorillas is a multiplayer VR game where you play as a gorilla with grappling hooks. Swing around, explore, and mess around with your friends!
 
