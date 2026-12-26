@@ -1,0 +1,153 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #2a553e;
+    color: #fff3df;
+    font: 16px/1.6 Silkscreen, monospace;
+}
+
+.top {
+    min-height: 100vh;
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+}
+
+a {
+    color: #ffcf33;
+}
+
+:focus-visible {
+    outline: 3px solid #ffffff;
+    outline-offset: 2px;
+}
+
+.scene {
+    position: relative;
+    flex: 1;
+    min-height: 340px;
+    overflow: hidden;
+    background: #427c54;
+}
+
+.scene h1 {
+    margin: 0;
+    padding: 80px 20px;
+    font: 120px/0.7 'Jersey 10', Silkscreen, monospace;
+    text-align: center;
+}
+
+.ready .scene {
+    background: #2a553e;
+}
+
+.ready .scene h1 {
+    opacity: 0;
+}
+
+.scene canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+main {
+    padding: 4px 32px 40px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 8px 40px;
+}
+
+p {
+    width: 100%;
+    margin: 0;
+    line-height: 1.3;
+}
+
+h2 {
+    margin: 0 0 20px;
+    font: 72px/0.8 'Jersey 10', Silkscreen, monospace;
+    text-transform: uppercase;
+}
+
+main h2 {
+    width: 100%;
+    margin-bottom: 4px;
+}
+
+footer {
+    padding: 20px 32px 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 16px;
+}
+
+footer a {
+    padding: 8px 16px;
+    background: #ffcf33;
+    color: #2a553e;
+    text-decoration: none;
+}
+
+footer a:hover {
+    background: #fff3df;
+}
+
+small {
+    font-size: 16px;
+    opacity: 0.75;
+}
+
+section {
+    padding: 40px 32px;
+}
+
+section p {
+    max-width: 900px;
+    margin-bottom: 8px;
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+@media (max-width: 700px) {
+    .scene h1 {
+        font-size: 72px;
+    }
+
+    main {
+        padding: 2px 16px 30px;
+        flex-direction: column;
+    }
+
+    h2 {
+        font-size: 56px;
+    }
+
+    footer {
+        padding: 10px 16px 30px;
+    }
+
+    section {
+        padding: 30px 16px;
+    }
+
+    section p {
+        font-size: 16px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
