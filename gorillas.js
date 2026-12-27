@@ -3,7 +3,7 @@
     const ctx = canvas && canvas.getContext("2d");
     if (!ctx) return;
 
-    const COLORS = ["#e02a2a", "#3f8ae6", "#ffd23c", "#F28C28", "#F4A7B9", "#a066e6"];
+    const COLORS = ["#e02a2a", "#3f8ae6", "#ffd23c", "#F28C28", "#F4A7B9", "#a066e6", "#32a852"];
     const SPEED = 1;
     const PHONE_GORILLAS = 4;
 
